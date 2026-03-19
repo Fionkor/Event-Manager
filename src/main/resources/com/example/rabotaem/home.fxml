@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<VBox spacing="20" xmlns="http://javafx.com/javafx/17.0.2"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.rabotaem.HomeController">
+
+    <Label text="🏠 Ласкаво просимо в Event Manager!"
+           style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #2E7D32;"/>
+
+    <VBox spacing="15" style="-fx-background-color: #E8F5E8; -fx-border-color: #4CAF50; -fx-border-radius: 10; -fx-background-radius: 10; -fx-padding: 20;">
+        <Label text="📊 Статистика системи" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+        <Label fx:id="eventsCountLabel" text="• Подій у системі: 0" style="-fx-font-size: 14px;"/>
+        <Label fx:id="usersCountLabel" text="• Користувачів: 0" style="-fx-font-size: 14px;"/>
+        <Label fx:id="userRoleLabel" text="• Ваша роль: Гість" style="-fx-font-size: 14px;"/>
+    </VBox>
+
+    <VBox spacing="10" style="-fx-background-color: #E3F2FD; -fx-border-color: #2196F3; -fx-border-radius: 10; -fx-background-radius: 10; -fx-padding: 20;">
+        <Label text="⚡ Швидкі дії" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+        <HBox spacing="10">
+            <Button text="🎫 Створити подію" onAction="#createEvent"
+                    style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-font-size: 12px; -fx-pref-height: 40;"/>
+            <Button text="📂 Перегляд каталогу" onAction="#showCatalog"
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-size: 12px; -fx-pref-height: 40;"/>
+        </HBox>
+    </VBox>
+
+</VBox>

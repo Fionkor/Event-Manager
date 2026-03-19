@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "eventId": "EVENT_261a1645",
+      "nameOfEvent": "Людина павук: Без дому",
+      "infoOfEvent": "Ця історія розповідае про те як після останього фільму де його всі забулі навіть компанія марел і тому тепер Людина Павук без грошей та без дому",
+      "timeOfEvent": "20:15",
+      "priceOfEvent": 15,
+      "typeOfEvent": "КИНО",
+      "ownerUsername": "petr_1991"
+    },
+    {
+      "eventId": "EVENT_0e59eccd",
+      "nameOfEvent": "Ромео та Джул'єта",
+      "infoOfEvent": "«Ромео и Джульетта» — это трагедия Уильяма Шекспира о двух молодых влюблённых из враждующих семей Монтеки и Капулетти в городе Верона.",
+      "timeOfEvent": "13:45",
+      "priceOfEvent": 20,
+      "typeOfEvent": "ТЕАТР",
+      "ownerUsername": "Fion_kor"
+    },
+    {
+      "eventId": "EVENT_2806d51c",
+      "nameOfEvent": "Дізель Шоу",
+      "infoOfEvent": "це популярний український гумористичний проєкт, який поєднує в собі скетчі, пародії, мініатюри, музичні номери й сатиру на повсякденне життя.",
+      "timeOfEvent": "16:30",
+      "priceOfEvent": 25,
+      "typeOfEvent": "КОНЦЕРТ",
+      "ownerUsername": "Fion_kor"
+    },
+    {
+      "eventId": "EVENT_fa0520e9",
+      "nameOfEvent": "95 Квартал",
+      "infoOfEvent": "це одна з найвідоміших українських гумористичних студій, заснована у 2003 році. ",
+      "timeOfEvent": "19:20",
+      "priceOfEvent": 15,
+      "typeOfEvent": "КОНЦЕРТ",
+      "ownerUsername": "Fion_kor"
+    },
+    {
+      "eventId": "EVENT_03c35d73",
+      "nameOfEvent": "Сольний стендап концерт Алли Волкової",
+      "infoOfEvent": "Сольний концерт — це виступ, де Алла сама на сцені перед аудиторією, без інших коміків, і розповідає свої жарти та історії. Наприклад:",
+      "timeOfEvent": "20:00",
+      "priceOfEvent": 10,
+      "typeOfEvent": "СТЕНДАП",
+      "ownerUsername": "Fion_kor"
+    },
+    {
+      "eventId": "EVENT_3df8d6ad",
+      "nameOfEvent": "Концерт Дзідзьо",
+      "infoOfEvent": "",
+      "timeOfEvent": "13:00",
+      "priceOfEvent": 122,
+      "typeOfEvent": "КОНЦЕРТ",
+      "ownerUsername": "UAConcert"
+    }
+  ]
+}

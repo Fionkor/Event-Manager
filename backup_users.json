@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "username": "Fion_kor",
+      "password": "Volovik_1",
+      "role": "ADMIN"
+    },
+    {
+      "username": "petr_1991",
+      "password": "kfkeoppoe",
+      "role": "USER"
+    },
+    {
+      "username": "Fion_kor",
+      "password": "Volovik_1",
+      "role": "ADMIN"
+    },
+    {
+      "username": "UAConcert",
+      "password": "qqqd",
+      "role": "USER"
+    }
+  ]
+}

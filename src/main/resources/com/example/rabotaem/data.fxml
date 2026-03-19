@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<VBox spacing="20" xmlns="http://javafx.com/javafx/17.0.2"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.rabotaem.DataController"
+      style="-fx-padding: 20;">
+
+    <Label text="💾 Керування даними"
+           style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #5D4037;"/>
+
+    <VBox spacing="15" style="-fx-background-color: #FFF3E0; -fx-border-color: #FF9800; -fx-border-radius: 10; -fx-background-radius: 10; -fx-padding: 20;">
+        <Label text="Дії з даними" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <HBox spacing="10">
+            <Button text="💾 Зберегти" onAction="#handleSaveData"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-pref-width: 120; -fx-pref-height: 40;"/>
+            <Button text="📥 Завантажити" onAction="#handleLoadData"
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white; -fx-pref-width: 120; -fx-pref-height: 40;"/>
+            <Button text="🗂️ Резервна копія" onAction="#handleCreateBackup"
+                    style="-fx-background-color: #FF9800; -fx-text-fill: white; -fx-pref-width: 120; -fx-pref-height: 40;"/>
+        </HBox>
+
+        <HBox spacing="10">
+            <Button text="📄 Експорт" onAction="#handleExportToText"
+                    style="-fx-background-color: #9C27B0; -fx-text-fill: white; -fx-pref-width: 120; -fx-pref-height: 40;"/>
+            <Button text="ℹ️ Інформація" onAction="#handleShowStorageInfo"
+                    style="-fx-background-color: #607D8B; -fx-text-fill: white; -fx-pref-width: 120; -fx-pref-height: 40;"/>
+            <Button text="🗑️ Очистити" onAction="#handleClearAll"
+                    style="-fx-background-color: #F44336; -fx-text-fill: white; -fx-pref-width: 120; -fx-pref-height: 40;"/>
+        </HBox>
+    </VBox>
+
+    <VBox spacing="10" style="-fx-background-color: #E0F2F1; -fx-border-color: #009688; -fx-border-radius: 10; -fx-background-radius: 10; -fx-padding: 20;">
+        <Label text="📊 Інформація про сховище" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+        <Label fx:id="eventsInfoLabel" text="Подій у пам'яті: 0" style="-fx-font-size: 14px;"/>
+        <Label fx:id="usersInfoLabel" text="Користувачів у пам'яті: 0" style="-fx-font-size: 14px;"/>
+    </VBox>
+
+</VBox>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<VBox spacing="20" xmlns="http://javafx.com/javafx/17.0.2"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.rabotaem.SupportController"
+      alignment="CENTER"
+      style="-fx-padding: 30;">
+
+    <Label text="📞 Служба підтримки EventCreator"
+           style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #00695C;"/>
+
+    <VBox spacing="20" style="-fx-background-color: #E0F7FA; -fx-border-color: #00BCD4; -fx-border-radius: 15; -fx-background-radius: 15; -fx-padding: 30;" prefWidth="600">
+        <Label text="Контактна інформація" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+        <VBox spacing="15">
+            <Label text="📧 Email: ilavolovk279@gmail.com" style="-fx-font-size: 14px;"/>
+            <Label text="📞 Телефон: +380-96-908-894" style="-fx-font-size: 14px;"/>
+            <Label text="🕒 Час роботи: 09:00 - 02:00" style="-fx-font-size: 14px;"/>
+            <Label text="💬 Чат підтримки: доступний у робочий час" style="-fx-font-size: 14px;"/>
+        </VBox>
+
+        <Separator/>
+
+        <VBox spacing="15">
+            <Label text="📝 Зворотний зв'язок" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <Label text="Опишіть вашу проблему чи пропозицію:"/>
+            <TextArea fx:id="feedbackArea" promptText="Введіть ваше повідомлення..." prefHeight="100" wrapText="true"/>
+            <Button text="Надіслати повідомлення" onAction="#handleSendFeedback"
+                    style="-fx-background-color: #00BCD4; -fx-text-fill: white; -fx-font-size: 14px; -fx-pref-height: 40;"
+                    maxWidth="Infinity"/>
+        </VBox>
+    </VBox>
+
+</VBox>

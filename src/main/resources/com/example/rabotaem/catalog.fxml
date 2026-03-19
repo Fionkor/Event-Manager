@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.rabotaem.CatalogController"
+      spacing="10" style="-fx-padding: 15;">
+
+    <Label text="🎪 Каталог подій" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+    <!-- Панель фільтрів та пошуку -->
+    <HBox spacing="15" alignment="CENTER_LEFT">
+        <Label text="Фільтр за категорією:"/>
+        <ComboBox fx:id="categoryFilter" prefWidth="150" onAction="#applyFilter"/>
+        <Label text="Пошук:"/>
+        <TextField fx:id="searchField" prefWidth="200" promptText="Введіть назву або опис..."/>
+        <Button text="Очистити вибір" onAction="#clearSelection" style="-fx-background-color: #f0f0f0;"/>
+    </HBox>
+
+    <!-- Основна таблиця подій -->
+    <TableView fx:id="eventsTable" prefHeight="400">
+        <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+    </TableView>
+
+    <!-- Панель деталей події та покупки -->
+    <VBox fx:id="eventDetailsPanel" spacing="10" style="-fx-border-color: #cccccc; -fx-border-width: 1; -fx-padding: 10; -fx-background-color: #f9f9f9;">
+        <Label text="🎟️ Обрана подія:" style="-fx-font-weight: bold;"/>
+        <Label fx:id="selectedEventLabel" style="-fx-font-size: 14; -fx-text-fill: #2c3e50;"/>
+
+        <Label text="Опис події:"/>
+        <TextArea fx:id="eventDescriptionArea" prefHeight="80" editable="false" wrapText="true"/>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Button fx:id="buyTicketButton" text="🎫 Купити квиток" onAction="#buyTicket"
+                    style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+            <Button text="📋 Детальніше" onAction="#viewEventDetails"
+                    style="-fx-background-color: #2196F3; -fx-text-fill: white;"/>
+        </HBox>
+    </VBox>
+
+    <Label text="💡 Підказка: Наведіть курсор на подію для перегляду опису, клацніть для вибору"
+           style="-fx-text-fill: #666; -fx-font-size: 11;"/>
+</VBox>
